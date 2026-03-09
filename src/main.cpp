@@ -4,7 +4,6 @@
 
 #include <ESP32_Host_MIDI.h>
 
-#include <Control_Surface.h>
 
 void setup() {
   Serial.begin(115200);
