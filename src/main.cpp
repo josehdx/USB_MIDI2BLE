@@ -12,7 +12,7 @@
 
 void setup() {
   // Use the high baud rate specified in the project configuration
-  Serial.begin(921600); 
+  Serial.begin(115200); 
 
   // Configuration for the BLE MIDI device
   MIDIHandlerConfig cfg;
